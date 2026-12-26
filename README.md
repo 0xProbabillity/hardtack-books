@@ -7,6 +7,7 @@ The articles come from Wikipedia, picked for emergencies: first aid, water, food
 | Language | Book | Title | Articles | Size |
 |---|---|---|---|---|
 | Arabic | survival | موسوعة النجاة | 1,325 | 55 MB |
+| Chinese (Simplified) | survival | 生存百科 | 1,332 | 61 MB |
 | Chinese (Traditional) | survival | 求生百科 | 1,332 | 61 MB |
 | Dutch | medicine | Medische encyclopedie | 3,491 | 49 MB |
 | Dutch | survival | Encyclopedie voor noodgevallen | 1,347 | 55 MB |
@@ -16,6 +17,8 @@ The articles come from Wikipedia, picked for emergencies: first aid, water, food
 | Hindi | survival | सर्वाइवल विश्वकोश | 865 | 25 MB |
 | Italian | survival | Enciclopedia di sopravvivenza | 1,351 | 57 MB |
 | Japanese | survival | サバイバル百科事典 | 1,391 | 66 MB |
+| Korean | medicine | 의학 백과 | 2,843 | 53 MB |
+| Korean | survival | 생존 백과 | 1,334 | 44 MB |
 | Polish | medicine | Encyklopedia medyczna | 3,755 | 52 MB |
 | Polish | survival | Encyklopedia przetrwania | 1,249 | 40 MB |
 | Portuguese | survival | Enciclopédia de sobrevivência | 1,312 | 55 MB |
