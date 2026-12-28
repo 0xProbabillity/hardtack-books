@@ -29,6 +29,17 @@ The articles come from Wikipedia, picked for emergencies: first aid, water, food
 
 Download them from [Releases](https://github.com/0xProbabillity/hardtack-books/releases).
 
+## Plant names
+
+`Hardtack.plants` is the download behind “Name a plant”: the app looks at a photo of a plant and says what it could be. It works without internet, and the photo stays on the phone.
+
+It holds two things in one file:
+
+- the picture part of [BioCLIP 2](https://huggingface.co/imageomics/bioclip-2) by the Imageomics Institute, made smaller (MIT license)
+- a list of more than 240,000 plants, with common names in 16 languages from [Wikidata](https://www.wikidata.org) (CC0)
+
+In our test with 722 photos the first name was right 6 times out of 10. When the app said “Most likely”, it was right 9 times out of 10. **So it is a guess, never proof.** Many poisonous plants look like safe ones. Never eat or use a plant because of this answer. The app does not name mushrooms.
+
 ## For information only
 
 This is not medical advice. The articles are written by volunteers and can be wrong or out of date. You alone are responsible for what you do with them.
